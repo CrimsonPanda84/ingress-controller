@@ -1,0 +1,7 @@
+namespace: pomerium
+commonLabels:
+  app.kubernetes.io/name: pomerium
+resources:
+  - ../crd
+  - ../pomerium
+  - ../gen_secrets

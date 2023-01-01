@@ -1,0 +1,37 @@
+repos:
+  - repo: https://github.com/pre-commit/pre-commit-hooks
+    rev: v4.0.1
+    hooks:
+      - id: trailing-whitespace
+      - id: end-of-file-fixer
+        exclude: "(integration/tpl/files/.*)"
+      - id: check-yaml
+        exclude: "deployment.yaml"
+      - id: check-added-large-files
+  - repo: https://github.com/syntaqx/git-hooks
+    rev: v0.0.17
+    hooks:
+      - id: go-mod-tidy
+  - repo: https://github.com/streetsidesoftware/cspell-cli
+    rev: v6.17.1
+    hooks:
+      - id: cspell
+        files: "^.*.go$"
+  - repo: local
+    hooks:
+      - id: lint
+        name: lint
+        language: system
+        entry: make
+        args: ["lint"]
+        types: ["go"]
+        pass_filenames: false
+        fail_fast: true
+      - id: deployment
+        name: deployment
+        fail_fast: true
+        language: system
+        entry: make
+        args: ["deployment"]
+        types: ["yaml"]
+        pass_filenames: false

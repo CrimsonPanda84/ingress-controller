@@ -1,0 +1,42 @@
+version: "0.2"
+language: en-US
+words:
+  - apimachinery
+  - apiserver
+  - configmap
+  - databroker
+  - deepcopy
+  - envtest
+  - filemgr
+  - finalizer
+  - hostnames
+  - keypair
+  - keypairs
+  - mockgen
+  - oidc
+  - otel
+  - otlp
+  - pomerium
+  - protobuf
+  - protojson
+  - readyz
+  - rego
+  - sharedkey
+  - sdkclient
+  - sslcert
+  - sslkey
+  - sslrootcert
+  - uifs
+  - unmarshaled
+  - upsert
+languageSettings:
+  - languageId: go
+    allowCompoundWords: false
+    ignoreRegExpList:
+      - Urls
+      - Base64
+      - "/kubebuilder:.*/"
+      - "/nolint:.*/"
+      - "/go:.*/"
+    includeRegExpList:
+      - CStyleComment

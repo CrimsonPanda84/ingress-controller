@@ -1,0 +1,72 @@
+- op: add
+  path: /rules/-
+  value:
+    apiGroups:
+      - ""
+    resources:
+      - namespaces
+    verbs:
+      - get
+      - list
+      - watch
+- op: add
+  path: /rules/-
+  value:
+    apiGroups:
+      - gateway.networking.k8s.io
+    resources:
+      - gatewayclasses
+      - gateways
+      - referencegrants
+    verbs:
+      - get
+      - list
+      - watch
+- op: add
+  path: /rules/-
+  value:
+    apiGroups:
+      - gateway.networking.k8s.io
+    resources:
+      - httproutes
+    verbs:
+      - get
+      - list
+      - watch
+      - patch
+- op: add
+  path: /rules/-
+  value:
+    apiGroups:
+      - gateway.networking.k8s.io
+    resources:
+      - gatewayclasses/status
+      - gateways/status
+      - httproutes/status
+    verbs:
+      - get
+      - patch
+      - update
+- op: add
+  path: /rules/-
+  value:
+    apiGroups:
+      - gateway.pomerium.io
+    resources:
+      - policyfilters
+    verbs:
+      - get
+      - list
+      - watch
+      - patch
+- op: add
+  path: /rules/-
+  value:
+    apiGroups:
+      - gateway.pomerium.io
+    resources:
+      - policyfilters/status
+    verbs:
+      - get
+      - patch
+      - update
