@@ -17,7 +17,7 @@ require (
 	github.com/hashicorp/go-set/v3 v3.0.1
 	github.com/iancoleman/strcase v0.3.0
 	github.com/martinlindhe/base36 v1.1.1
-	github.com/open-policy-agent/opa v1.17.0
+	github.com/open-policy-agent/opa v1.17.1
 	github.com/pomerium/pomerium v0.32.5-rc.1.0.20260609183358-f01b9fe17fe2
 	github.com/pomerium/pomerium/pkg/grpc/config v0.0.0-20260609183358-f01b9fe17fe2
 	github.com/pomerium/pomerium/pkg/grpc/databroker v0.0.0-20260609183358-f01b9fe17fe2
@@ -33,7 +33,7 @@ require (
 	go.uber.org/mock v0.6.0
 	go.uber.org/zap v1.28.0
 	golang.org/x/net v0.55.0
-	golang.org/x/sync v0.20.0
+	golang.org/x/sync v0.21.0
 	google.golang.org/grpc v1.81.1
 	google.golang.org/protobuf v1.36.12-0.20260120151049-f2248ac996af
 	gopkg.in/yaml.v3 v3.0.1
